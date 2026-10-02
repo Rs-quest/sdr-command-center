@@ -1,70 +1,159 @@
-# Getting Started with Create React App
+# SDR Command Center
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A lightweight sales operations platform built to streamline SDR workflows, reduce manual list-management tasks, and improve outbound efficiency.
 
-## Available Scripts
+## Overview
 
-In the project directory, you can run:
+The SDR Command Center was built to solve operational bottlenecks within an outbound sales workflow.
 
-### `npm start`
+Before the tool was introduced, SDRs relied on manual processes to manage prospect lists, identify duplicate contacts, and prepare accounts for outreach. This created unnecessary administrative work and reduced the time available for actual prospecting.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+I led the project from **problem discovery through MVP deployment**, working with SDR users to identify pain points, prioritize features, define requirements, and deliver a working solution in **3 weeks**.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Problem
 
-### `npm test`
+The existing workflow created several challenges:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+* Manual prospect list management
+* Duplicate contacts entering outreach lists
+* Time-consuming data preparation
+* Limited visibility into list quality
+* Repetitive administrative work for SDRs
+* Reduced time available for outbound activities
 
-### `npm run build`
+The goal was to create a centralized workflow that would make prospect preparation faster, cleaner, and easier to manage.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Solution
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+The SDR Command Center provides a centralized workflow for SDRs to:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+* Manage prospect lists
+* Identify and eliminate duplicate contacts
+* Organize outreach data
+* Standardize list preparation
+* Reduce repetitive manual work
+* Improve the quality and readiness of prospect data
 
-### `npm run eject`
+The product was designed around the actual workflow of SDR users rather than simply adding another layer of tooling.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Impact
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The MVP delivered measurable improvements to the sales workflow:
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+| Metric                 |              Result |
+| ---------------------- | ------------------: |
+| MVP delivery           |         **3 weeks** |
+| List management time   |   **93% reduction** |
+| Processing time        |  **40 min → 2 min** |
+| Duplicate contact rate |  **28% eliminated** |
+| Outreach efficiency    | **30% improvement** |
+| Users supported        |          **2 SDRs** |
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The largest improvement came from reducing weekly list-management time from approximately **40 minutes to 2 minutes**, allowing SDRs to spend more time on revenue-generating activities.
 
-## Learn More
+##  Product Process
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### 1. Discovery
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+I worked directly with SDR users to understand:
 
-### Code Splitting
+* Where time was being lost
+* Which tasks were repetitive
+* Where data quality issues occurred
+* Which problems had the greatest impact on productivity
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+###2. Problem Prioritization
 
-### Analyzing the Bundle Size
+I prioritized problems based on:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+User impact
+Frequency
+Time savings potential
+Implementation effort
+Revenue-team relevance
 
-### Making a Progressive Web App
+###3. Requirements
+I translated the identified problems into functional requirements and prioritized the MVP around the highest-value workflows.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+###4. MVP Development
 
-### Advanced Configuration
+The first version was delivered in 3 weeks, focusing on the core workflows required to eliminate the largest operational bottlenecks.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+###5. Feedback & Iteration
 
-### Deployment
+Following implementation, I gathered user feedback and usage insights to identify additional improvements and prioritize subsequent iterations.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Technology
+React
+Tailwind CSS
+JavaScript
+API integrations
+Data processing
+Git / GitHub
 
-### `npm run build` fails to minify
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+###My Role
+
+Product & Operations Lead
+
+I owned the project across product discovery, prioritization, requirements, and delivery.
+
+Responsibilities included:
+
+Identifying operational pain points
+Conducting user discovery with SDRs
+Defining product requirements
+Prioritizing the MVP roadmap
+Coordinating development
+Validating functionality
+Gathering user feedback
+Measuring workflow improvements
+Iterating based on usage and business impact
+
+Product Thinking
+
+The project was intentionally approached as a product problem rather than simply an internal automation task.
+
+The core principle was:
+
+Reduce operational friction so revenue teams can spend more time selling.
+
+This meant prioritizing features based on their impact on SDR productivity and the broader revenue workflow.
+
+Key Learnings
+Build around the user's actual workflow
+
+The biggest opportunities were found by observing where SDRs were spending time rather than starting with a predefined technical solution.
+
+Prioritize measurable outcomes
+
+The MVP was evaluated based on measurable improvements in time, data quality, and outreach efficiency.
+
+Ship quickly, then iterate
+
+Rather than attempting to build a complete platform, the project focused on delivering the highest-value workflow improvements first and using feedback to guide future development.
+
+Potential Next Steps
+
+Future iterations could include:
+
+Automated CRM synchronization
+Lead scoring
+Account prioritization
+Automated enrichment
+Outreach performance analytics
+SDR activity dashboards
+Automated duplicate detection
+Workflow automation
+Integration with additional sales intelligence platforms
+📁 Project
+
+Built as an internal sales operations product to support the revenue team.
+
+Status: MVP deployed
+
+Development time: 3 weeks
+
+Primary users: SDR team
+
+Focus: Sales Operations · Product Management · Revenue Operations · Workflow Automation
